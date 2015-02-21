@@ -16,11 +16,11 @@
 
 | event          | parameter     |implemented | description |
 |:---------------|:--------------|:----------:|:------------|
-| pimp:begin     |               | YES        | when browser DOMContentLoaded received |
+| pimp:begin     | DOM event     | YES        | when browser DOMContentLoaded received |
 | pimp:configure | configuration | YES        | after pimp:begin |
 | pimp:load      | [video id]    | NO         | when WebSocket "load" event |
 | pimp:play      |               | NO         | when WebSocket "play" event |
 | pimp:play      | video id      | YES        | when WebSocket "play" event |
 | pimp:pause     |               | NO         | when WebSocket "pause" event |
 | pimp:stop      |               | YES        | when WebSocket "stop" event |
-| pimp:end       |               | YES        | _to be defined_ |
+| pimp:end       | DOM event     | YES        | _to be defined_ |
