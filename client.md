@@ -5,11 +5,11 @@
 | event | parameter   | implemented | description |
 |:------|:------------|:-----------:|:------------|
 | load  | [video id]  | NO          | add to playlist videos corresponding to identifier |
-| play  |             | NO          | Resume from pause if "pause" event previously called otherwise do nothing |
-| play  | video id    | YES*        | add to playlist video corresponding to identifier and play it |
+| play  |             | NO          | Resume from pause or play content of playlist |
+| play  | video id    | YES*        | clear playlist, add to playlist video corresponding to identifier and play it |
 | start | video id    | YES         | same as "play" (partial) form compatibility |
 | pause |             | NO          | pause playing |
-| stop  |             | YES*        | stop playing and clear playlist |
+| stop  |             | YES*        | stop playing |
 
 \* partial implementation
 
