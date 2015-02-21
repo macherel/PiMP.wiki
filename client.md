@@ -5,7 +5,7 @@
 | event | parameter   | implemented | description |
 |:------|:------------|:-----------:|:------------|
 | load  | [video id]  | NO          | add to playlist videos corresponding to identifier |
-| play  |             | NO          | after "pause" event, resume video playing |
+| play  |             | NO          | Resume from pause if "pause" event previously called otherwise do nothing |
 | play  | video id    | YES*        | add to playlist video corresponding to identifier and play it |
 | start | video id    | YES         | same as "play" (partial) form compatibility |
 | pause |             | NO          | pause playing |
