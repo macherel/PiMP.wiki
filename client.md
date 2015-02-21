@@ -7,6 +7,7 @@
 | load  | [video id]  | NO          | add to playlist videos corresponding to identifier |
 | play  |             | NO          | after "pause" event, resume video playing |
 | play  | video id    | YES*        | add to playlist video corresponding to identifier and play it |
+| start | video id    | YES         | same as "play" (partial) form compatibility |
 | pause |             | NO          | pause playing |
 | stop  |             | YES*        | stop playing and clear playlist |
 
