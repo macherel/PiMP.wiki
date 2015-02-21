@@ -1,16 +1,26 @@
 # Client part
 
-WebSocket events
+## WebSocket events
 
+| event | parameter   | implemented | description |
+|:------|:------------|:-----------:|:------------|
+| load  | [video id]  | NO          | add to playlist videos corresponding to identifier |
+| play  |             | NO          | after "pause" event, resume video playing |
+| play  | video id    | YES*        | add to playlist video corresponding to identifier and play it |
+| pause |             | NO          | pause playing |
+| stop  |             | YES*        | stop playing and clear playlist |
 
-| event | parameter   | description |
-|:------|:------------|:------------|
-| load  | video URL   | add video to playlist |
-| load  | video id    | add to playlist video corresponding to identifier |
-| load  | [video URL] | add videos to playlist |
-| load  | [video id]  | add to playlist videos corresponding to identifier |
-| play  | void        | after "pause" event, resume video playing |
-| play  | video URL   | add video to playlist and play it |
-| play  | video id    | add to playlist video corresponding to identifier and play it |
-| pause | void        | pause playing |
-| stop  | void        | stop playing and clear playlist |
+\* partial implementation
+
+## Browser events
+
+| event          | parameter     |implemented | description |
+|:---------------|:--------------|:----------:|:------------|
+| pimp:begin     |               | YES        | when browser DOMContentLoaded received |
+| pimp:configure | configuration | YES        | after pimp:begin |
+| pimp:load      | [video id]    | NO         | when WebSocket "load" event |
+| pimp:play      |               | NO         | when WebSocket "play" event |
+| pimp:play      | video id      | YES        | when WebSocket "play" event |
+| pimp:pause     |               | NO         | when WebSocket "pause" event |
+| pimp:stop      |               | YES        | when WebSocket "stop" event |
+| pimp:end       |               | YES        | to be defined |
