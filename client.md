@@ -23,4 +23,5 @@
 | pimp:play      | video id      | YES        | when WebSocket "play" event |
 | pimp:pause     |               | NO         | when WebSocket "pause" event |
 | pimp:stop      |               | YES        | when WebSocket "stop" event |
+| pimp:stopped   |               | YES        | when player stopped (send by vlc.player module) |
 | pimp:end       | DOM event     | YES        | when browser unload event |
