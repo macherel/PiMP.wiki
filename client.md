@@ -4,7 +4,7 @@
 
 | event | parameter   | implemented | description |
 |:------|:------------|:-----------:|:------------|
-| load  | [video id]  | NO          | clear playlist and add to playlist videos corresponding to identifier |
+| load  | [video id]  | NO          | clear playlist and add to playlist videos corresponding to identifiers from array parameter |
 | play  |             | NO          | Resume from pause or play content of playlist |
 | play  | video id    | YES*        | clear playlist, add to playlist video corresponding to identifier and play it |
 | start | video id    | YES         | same as "play" (partial) form compatibility |
