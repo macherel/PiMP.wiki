@@ -4,12 +4,12 @@
 
 | event | parameter   | implemented | description |
 |:------|:------------|:-----------:|:------------|
-| load  | [video id]  | NO          | clear playlist and add to playlist videos corresponding to identifiers from array parameter |
-| play  |             | NO          | Resume from pause or play content of playlist |
-| play  | video id    | YES*        | clear playlist, add to playlist video corresponding to identifier and play it |
+| load  | [video id]  | YES         | clear playlist and add to playlist videos corresponding to identifiers from array parameter |
+| play  |             | YES         | Resume from pause or play content of playlist |
+| play  | video id    | YES         | clear playlist, add to playlist video corresponding to identifier and play it |
 | start | video id    | YES         | same as "play" (partial) form compatibility |
-| pause |             | NO          | pause playing |
-| stop  |             | YES*        | stop playing |
+| pause |             | YES         | pause playing |
+| stop  |             | YES         | stop playing |
 
 \* partial implementation
 
@@ -19,10 +19,10 @@
 |:---------------|:--------------|:----------:|:------------|
 | pimp:begin     | DOM event     | YES        | when browser DOMContentLoaded received |
 | pimp:configure | configuration | YES        | after pimp:begin |
-| pimp:load      | [video id]    | NO         | when WebSocket "load" event |
-| pimp:play      |               | NO         | when WebSocket "play" event |
+| pimp:load      | [video id]    | YES        | when WebSocket "load" event |
+| pimp:play      |               | YES        | when WebSocket "play" event |
 | pimp:play      | video id      | YES        | when WebSocket "play" event |
-| pimp:pause     |               | NO         | when WebSocket "pause" event |
+| pimp:pause     |               | YES        | when WebSocket "pause" event |
 | pimp:stop      |               | YES        | when WebSocket "stop" event |
 | pimp:stopped   |               | YES        | when player stopped (send by vlc.player module) |
 | pimp:end       | DOM event     | YES        | when browser unload event |
