@@ -23,4 +23,4 @@
 | pimp:play      | video id      | YES        | when WebSocket "play" event |
 | pimp:pause     |               | NO         | when WebSocket "pause" event |
 | pimp:stop      |               | YES        | when WebSocket "stop" event |
-| pimp:end       | DOM event     | YES        | _to be defined_ |
+| pimp:end       | DOM event     | YES        | when browser unload event |
